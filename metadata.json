@@ -1,0 +1,8 @@
+{
+  "name": "Moner Bondhu - AI Relationship Counselor",
+  "description": "An AI-powered application designed to provide empathetic support and counseling for personal and relationship challenges, acting as a digital psychologist to help users navigate their emotions and improve their connections.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
